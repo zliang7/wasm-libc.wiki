@@ -5,7 +5,8 @@
 * floor / floorf/ floorl
 * fmax / fmaxf / fmaxl
 * fmin / fminf / fminl
-* round / roundf / roundl
+* nearbyint / nearbyintf / nearbyintl
+* ~~round / roundf / roundl~~
 * sqrt / sqrtf / sqrtl
 * trunc / truncf / truncl
 
